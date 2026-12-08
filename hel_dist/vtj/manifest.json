@@ -1,0 +1,14 @@
+{
+  "protocol": "melt-vtj/1",
+  "package": "@melt-js/comps-vue3-wes",
+  "version": "2026.12.8-2",
+  "library": "MeltCompsVue3Wes",
+  "assetsLibrary": "MeltCompsVue3WesMaterial",
+  "components": [
+    "WesWaveBoard",
+    "WesPickTaskList"
+  ],
+  "material": "be24997aea672c85/material.js",
+  "hel": "be24997aea672c85/hel.js",
+  "umd": "be24997aea672c85/umd.js"
+}
